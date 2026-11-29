@@ -285,6 +285,8 @@ sequenceDiagram
 
 Your settings and sign-in are kept in `%APPDATA%\Zero+` and survive updates and reinstalls.
 
+📝 See what's changed in each version in the [changelog](CHANGELOG.md). Found a bug or have an idea? [Open an issue](https://github.com/JakeCoolnia/ZeroPlus/issues/new/choose).
+
 ---
 
 ## ❓ FAQ
