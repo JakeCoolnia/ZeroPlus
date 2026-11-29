@@ -2,6 +2,16 @@
 
 All notable changes to Zero+ are listed here. Versions follow [semantic versioning](https://semver.org/). Download any version from the [Releases page](https://github.com/JakeCoolnia/ZeroPlus/releases); installed copies update themselves.
 
+## [1.0.2] - 2026-11-29
+
+### Changed
+- 🎨 Buttons, highlights and charts use the electric blue from the Zero+ bolt.
+- 💿 The setup and uninstall wizards show the Zero+ logo and icon.
+- 🏷️ The program and installer list JakeCoolnia as the publisher, with a copyright notice and a link to the GitHub page.
+
+### Fixed
+- 🧭 The developer copy of Zero+ no longer interferes with the installed app's Start menu shortcut.
+
 ## [1.0.1] - 2026-11-29
 
 ### Fixed
@@ -26,5 +36,6 @@ First public release. 🎉
 - 🔄 **Automatic updates** from GitHub Releases.
 - 🧪 **Demo mode** to try everything without an eero account.
 
+[1.0.2]: https://github.com/JakeCoolnia/ZeroPlus/releases/tag/v1.0.2
 [1.0.1]: https://github.com/JakeCoolnia/ZeroPlus/releases/tag/v1.0.1
 [1.0.0]: https://github.com/JakeCoolnia/ZeroPlus/releases/tag/v1.0.0
